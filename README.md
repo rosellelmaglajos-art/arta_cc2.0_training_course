@@ -1,0 +1,1 @@
+# arta_cc2.0_training_course
